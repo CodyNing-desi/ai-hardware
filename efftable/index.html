@@ -118,6 +118,24 @@ dialog .lengths{display:flex;margin:14px 0}.lengths .len{min-height:43px}.review
 :root{--p:14px}.shell{padding-inline:9px}.brand{font-size:20px}.headTools{gap:7px}.demo{display:none}.notices{padding:10px}.notice{padding-inline:11px}.timerPane{padding:12px 13px}.tasklink strong{font-size:16px}.priority{font-size:11px}.filters button,.contextline{font-size:13px}.from{font-size:13px}.head .smallBtn{padding:8px 9px}.noteAction,.quietBtn{font-size:13px}.presets svg{display:none}.taskRow .taskName time{font-size:12px}.evt{gap:8px}.safetyStrip{font-size:12px;padding:9px}.safetyStrip .stop{gap:5px;padding:8px 10px}
 }
 dialog{max-height:min(91dvh,920px)}dialog :is(input,textarea,select){font-size:16px!important}.mobileDevice .deskScene{background-color:#856745}
+@media(max-width:700px) and (min-height:560px){
+ .shell.mailview,.shell.taskview{display:flex;flex-direction:column;padding-bottom:0;gap:0;height:100vh;height:100dvh;min-height:0}
+ .shell:is(.taskview,.mailview) main{display:flex;flex-direction:column;gap:0;margin:0;flex:1;min-height:0}
+ .shell:is(.taskview,.mailview) .leftCol{flex:none}
+ .shell.mailview .inbox,.shell.taskview .tasks{display:flex;flex:1;min-height:0;margin-bottom:10px;overflow:hidden}
+ .shell:is(.taskview,.mailview) .endnote{display:none}
+ .shell:is(.taskview,.mailview) .mobileNav{flex:none;position:static;margin-inline:-13px;z-index:2}
+ .shell .notices,.shell .taskflow{overflow-y:auto;overscroll-behavior-y:contain;min-height:0;-webkit-overflow-scrolling:touch;scroll-padding-block:14px}
+ .notices .notice:last-of-type{margin-bottom:4px}
+ .taskflow .taskRow:last-of-type{padding-bottom:6px}
+}
+@media(max-width:368px) and (min-height:560px){.shell:is(.taskview,.mailview) .mobileNav{margin-inline:-9px}}
+@media(max-width:700px) and (min-height:560px) and (max-height:745px){
+ .mailview .inbox .head{padding-top:10px}.mailview .inboxMode{padding-top:1px}.mailview .notices{padding-top:10px}
+ .filters{margin-top:3px}.timerPane{padding:10px 13px 10px}.notice{margin-bottom:9px}.note-body{padding:9px 0;gap:3px}.note-body strong{margin-top:3px;font-size:17px}.noteButtons{min-height:43px}.run,.busy .run{min-height:36px}
+}
+@media(min-width:1001px) and (max-height:720px){.timerPane .dial{width:min(59%,17.5vh)}.leftCol .run{margin-top:8px}}
+
 @media(min-width:701px) and (orientation:portrait) and (min-height:1000px) and (max-width:1280px){
  .shell{min-height:940px;max-height:1450px}.plan{display:block;padding-bottom:5px}.timerPane{flex:none}.plan .head{padding-top:10px}.plan .agenda{padding-top:4px}.plan .agenda button{min-height:34px}.plan{min-height:147px}.taskflow{padding-top:11px}.nextAction{padding:9px 15px}.nextAction h1{margin:8px 0}.nextAction p{margin-bottom:5px}.taskName{min-height:39px}.taskRow{min-height:47px}.listrow{margin-top:8px}.head h2{font-size:20px}.notice{padding:4px 18px}.note-body strong{font-size:19px}.note-body .excerpt{font-size:16px}
 }
